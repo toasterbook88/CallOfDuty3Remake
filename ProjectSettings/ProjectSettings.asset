@@ -1,0 +1,9 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!124 &12400000
+ProjectSettings:
+  m_ObjectHideFlags: 0
+  m_serializedVersion: 2
+  m_ProductName: CallOfDuty3Remake
+  m_CompanyName: DefaultCompany
+  m_DataCompressionFormat: 2

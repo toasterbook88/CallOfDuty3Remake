@@ -1,0 +1,110 @@
+# Call of Duty 3 Remake - Asset Download Links
+# Generated from PROJECT_PLAN.md Part 5: Download Checklist
+
+## UNITY ASSET STORE (Free Assets)
+# Note: These must be downloaded through Unity Editor's Asset Store window
+# after installing Unity and logging in with a Unity ID
+
+1. WW2 Armed Forces Demo (Vehicles)
+   URL: https://assetstore.unity.com/packages/3d/vehicles/land/ww2-armed-forces-demo-184465
+   Description: Free WW2 vehicle pack including tanks, jeeps, half-tracks
+
+2. Low Poly 3D Stylized Guns - WW2 (US Weapons)
+   URL: https://assetstore.unity.com/packages/3d/props/weapons/lowpoly-3d-stylized-guns-ww2-u-s-207761
+   Description: Free WW2 weapon pack (US weapons)
+
+3. Polygon War Pack - Art by Synty (Environment)
+   URL: https://assetstore.unity.com/packages/3d/environments/historic/polygon-war-pack-art-by-synty-106992
+   Description: Free low-poly environment pack for WW2 settings
+
+## SKETCHFAB (Free Models - Requires Free Account)
+# Download as FBX or OBJ format after creating free Sketchfab account
+
+1. WW2 German Wehrmacht Soldier
+   URL: https://sketchfab.com/3d-models/ww2-german-wehrmacht-soundier-8f519608b01247fbb9d7bc119ce961ff
+   Description: German soldier model for enemy AI
+
+2. Low Poly WW2 Soldier
+   URL: https://sketchfab.com/3d-models/low-poly-ww2-soldier-045513909a684d259d59f2a1217f45d9
+   Description: Allied soldier model variants
+
+## SOUND EFFECTS (Direct Download - WAV format)
+# These can be downloaded directly with wget or browser
+
+1. Rifle Sound
+   URL: https://soundbible.com/grab.php?id=1881&type=wav
+   Filename: rifle_shot.wav
+   Description: M1 Garand or similar rifle sound
+
+2. Machine Gun Sound
+   URL: https://soundbible.com/grab.php?id=2041&type=wav
+   Filename: machine_gun.wav
+   Description: Thompson or MG42 machine gun sound
+
+3. Explosion Sound
+   URL: https://soundbible.com/grab.php?id=1722&type=wav
+   Filename: explosion.wav
+   Description: Grenade or explosion sound
+
+## ADDITIONAL RECOMMENDED ASSETS (Optional Enhancements)
+
+### Environment & Props
+- https://assetstore.unity.com/packages/3d/environments/ww2-medieval-pack-142869
+- https://assetstore.unity.com/packages/3d/props/ww2-props-pack-152308
+- https://assetstore.unity.com/packages/3d/environments/ww2-european-village-pack-175128
+
+### Advanced Weapons
+- https://assetstore.unity.com/packages/3d/props/weapons/ww2-weapons-pack-152307
+- https://assetstore.unity.com/packages/3d/props/weapons/realistic-ww2-weapons-176485
+
+### Audio Enhancement
+- https://assetstore.unity.com/packages/audio/sound-fx/ww2-sound-effects-pack-167261
+- https://assetstore.unity.com/packages/audio/sound-fx/military-weapon-sounds-147310
+
+## DOWNLOAD INSTRUCTIONS
+
+### For Unity Asset Store Assets:
+1. Install Unity Hub and Unity Editor (see UNITY_INSTALLATION_GUIDE.md)
+2. Launch Unity Hub
+3. Sign in with your Unity ID
+4. Open Asset Store window in Unity Editor (Window → Asset Store)
+5. Search for or paste each URL above
+6. Click "Download" then "Import" into your project
+7. Import into appropriate folders:
+   - Vehicles → Assets/Models/Vehicles/ or Assets/Prefabs/Vehicles/
+   - Weapons → Assets/Models/Weapons/ or Assets/Prefabs/Weapons/
+   - Environment → Assets/Models/Environment/ or Assets/Prefabs/Environment/
+
+### For Sketchfab Models:
+1. Create free account at sketchfab.com
+2. Visit each model URL above
+3. Click "Download" button (may require login)
+4. Choose FBX or OBJ format
+5. Extract and place in:
+   - Enemy Models → Assets/Models/Characters/Enemy/
+   - Allied Models → Assets/Models/Characters/Allied/
+
+### For Sound Effects:
+1. Use the provided URLs to download WAV files
+2. Place in: Assets/Audio/SFX/
+3. Consider converting to appropriate audio format in Unity if needed
+
+## VERIFICATION
+After downloading, your project structure should include:
+- Assets/Models/ (all 3D models organized by type)
+- Assets/Prefabs/ (preconfigured game objects)
+- Assets/Audio/ (sound effects and music)
+- Assets/Materials/ (materials for models)
+- Assets/Animations/ (animation clips)
+
+## TROUBLESHOOTING
+- If Asset Store says "Not Available": Search by name instead of direct URL
+- If download fails: Check internet connection and Unity account status
+- If models appear broken: Check import settings (scale, rig, animations)
+- If sounds don't play: Check Audio Source components and volume settings
+
+## NEXT STEPS AFTER DOWNLOAD
+1. Run the project setup verification script
+2. Begin implementing core systems from the project plan
+3. Create initial scenes (Main Menu, first mission)
+4. Set up version control (git init)
